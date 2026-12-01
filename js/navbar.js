@@ -3,7 +3,7 @@
 
 const navbarContainer = document.getElementById('navbar-container');
 
-fetch('./components/navbar.html')
+fetch('./Components/navbar.html')
     .then(response => {
 
         if (!response.ok) {
