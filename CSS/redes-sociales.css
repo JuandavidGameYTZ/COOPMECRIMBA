@@ -1,0 +1,772 @@
+
+/* ========================================== */
+/* PAGINA REDES SOCIALES COOPMECRIMBA */
+/* ========================================== */
+
+
+/* CONTENEDOR GENERAL */
+
+.redes-page {
+
+    width: 90%;
+
+    max-width: 1250px;
+
+    margin: 0 auto;
+
+    padding: 60px 0 90px;
+
+}
+
+
+/* ========================================== */
+/* ENCABEZADO PRINCIPAL */
+/* ========================================== */
+
+
+.redes-hero {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 40px;
+
+    min-height: 330px;
+
+    padding: 60px 65px;
+
+    background: linear-gradient(
+        120deg,
+        var(--verdemuyoscuro),
+        var(--verdeoscuro)
+    );
+
+    border-radius: 22px;
+
+    overflow: hidden;
+
+}
+
+
+.redes-hero-contenido {
+
+    max-width: 750px;
+
+}
+
+
+.redes-etiqueta {
+
+    display: inline-block;
+
+    padding: 9px 18px;
+
+    margin-bottom: 22px;
+
+    background-color: rgba(255, 255, 255, 0.15);
+
+    color: var(--blanco);
+
+    border-radius: 20px;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+}
+
+
+.redes-hero h1 {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 40px;
+
+    line-height: 1.3;
+
+    color: var(--blanco);
+
+    margin-bottom: 22px;
+
+}
+
+
+.redes-hero p {
+
+    max-width: 700px;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 16px;
+
+    line-height: 1.9;
+
+    color: rgba(255, 255, 255, 0.85);
+
+}
+
+
+/* ICONO DECORATIVO */
+
+.redes-hero-icono {
+
+    width: 190px;
+
+    height: 190px;
+
+    min-width: 190px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border: 2px solid rgba(255, 255, 255, 0.2);
+
+    background-color: rgba(255, 255, 255, 0.08);
+
+    border-radius: 50%;
+
+}
+
+
+.redes-hero-icono span {
+
+    font-size: 100px;
+
+    color: rgba(255, 255, 255, 0.9);
+
+}
+
+
+/* ========================================== */
+/* LISTADO DE REDES */
+/* ========================================== */
+
+
+.redes-listado {
+
+    margin-top: 85px;
+
+}
+
+
+/* ENCABEZADO DEL LISTADO */
+
+.redes-listado-encabezado {
+
+    text-align: center;
+
+    margin-bottom: 50px;
+
+}
+
+
+.redes-listado-encabezado > span {
+
+    display: block;
+
+    margin-bottom: 15px;
+
+    color: var(--verdeoscuro);
+
+    font-family: Arial, sans-serif;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+}
+
+
+.redes-listado-encabezado h2 {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 34px;
+
+    color: var(--verdemuyoscuro);
+
+    margin-bottom: 15px;
+
+}
+
+
+.redes-listado-encabezado p {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 16px;
+
+    line-height: 1.7;
+
+    color: var(--blancogris);
+
+}
+
+
+/* ========================================== */
+/* GRID DE REDES SOCIALES */
+/* ========================================== */
+
+
+.redes-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 28px;
+
+}
+
+
+/* TARJETAS */
+
+.redes-card {
+
+    display: flex;
+
+    flex-direction: column;
+
+    min-height: 390px;
+
+    padding: 32px;
+
+    background-color: var(--blanco);
+
+    border: 1px solid rgba(1, 111, 48, 0.12);
+
+    border-radius: 18px;
+
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.06);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
+
+}
+
+
+/* HOVER */
+
+.redes-card:hover {
+
+    transform: translateY(-7px);
+
+    border-color: var(--verde);
+
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.10);
+
+}
+
+
+/* PARTE SUPERIOR */
+
+.redes-card-superior {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-bottom: 35px;
+
+}
+
+
+/* CONTENEDOR DE ICONOS */
+
+.redes-card-icono {
+
+    width: 85px;
+
+    height: 85px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background-color: rgba(93, 204, 23, 0.13);
+
+    border-radius: 20px;
+
+    transition: background-color 0.3s ease;
+
+}
+
+
+.redes-card-icono span {
+
+    font-size: 43px;
+
+    color: var(--verdeoscuro);
+
+    transition: color 0.3s ease;
+
+}
+
+
+/* COLORES PROPIOS DE CADA RED COMO DETALLE */
+
+.redes-instagram {
+
+    border-bottom: 4px solid #C13584;
+
+}
+
+
+.redes-tiktok {
+
+    border-bottom: 4px solid #222222;
+
+}
+
+
+.redes-facebook {
+
+    border-bottom: 4px solid #1877F2;
+
+}
+
+
+/* EFECTO HOVER DE ICONOS */
+
+.redes-card:hover .redes-card-icono {
+
+    background-color: var(--verdeoscuro);
+
+    border-bottom-color: transparent;
+
+}
+
+
+.redes-card:hover .redes-card-icono span {
+
+    color: var(--blanco);
+
+}
+
+
+/* NUMERACION */
+
+.redes-card-numero {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    color: var(--blancogris);
+
+}
+
+
+/* CONTENIDO */
+
+.redes-card-contenido {
+
+    flex: 1;
+
+}
+
+
+.redes-card-contenido h3 {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 25px;
+
+    color: var(--verdemuyoscuro);
+
+    margin-bottom: 18px;
+
+}
+
+
+.redes-card-contenido p {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 15px;
+
+    line-height: 1.9;
+
+    color: #666666;
+
+}
+
+
+/* ========================================== */
+/* BOTONES DE REDES */
+/* ========================================== */
+
+
+.redes-card-pie {
+
+    margin-top: 30px;
+
+    padding-top: 22px;
+
+    border-top: 1px solid rgba(1, 111, 48, 0.12);
+
+}
+
+
+.redes-boton {
+
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 10px;
+
+    padding: 14px 18px;
+
+    background-color: var(--verdeoscuro);
+
+    color: var(--blanco);
+
+    border-radius: 9px;
+
+    text-decoration: none;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    transition: background-color 0.2s ease,
+                transform 0.2s ease;
+
+}
+
+
+.redes-boton:hover {
+
+    background-color: var(--verdemuyoscuro);
+
+    transform: translateY(-2px);
+
+}
+
+
+.redes-boton span {
+
+    font-size: 20px;
+
+}
+
+
+/* ========================================== */
+/* MENSAJE FINAL */
+/* ========================================== */
+
+
+.redes-final {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 30px;
+
+    margin-top: 90px;
+
+    padding: 45px;
+
+    background: linear-gradient(
+        120deg,
+        rgba(93, 204, 23, 0.12),
+        rgba(1, 111, 48, 0.08)
+    );
+
+    border: 1px solid rgba(1, 111, 48, 0.12);
+
+    border-radius: 18px;
+
+}
+
+
+.redes-final-icono {
+
+    width: 85px;
+
+    height: 85px;
+
+    min-width: 85px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background-color: var(--verdeoscuro);
+
+    border-radius: 18px;
+
+}
+
+
+.redes-final-icono span {
+
+    font-size: 43px;
+
+    color: var(--blanco);
+
+}
+
+
+.redes-final-contenido h2 {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 25px;
+
+    color: var(--verdemuyoscuro);
+
+    margin-bottom: 13px;
+
+}
+
+
+.redes-final-contenido p {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 15px;
+
+    line-height: 1.9;
+
+    color: #555555;
+
+}
+
+
+/* ========================================== */
+/* RESPONSIVE */
+/* ========================================== */
+
+
+@media (max-width: 1000px) {
+
+
+    .redes-hero {
+
+        padding: 45px;
+
+    }
+
+
+    .redes-hero h1 {
+
+        font-size: 34px;
+
+    }
+
+
+    .redes-hero-icono {
+
+        width: 145px;
+
+        height: 145px;
+
+        min-width: 145px;
+
+    }
+
+
+    .redes-hero-icono span {
+
+        font-size: 75px;
+
+    }
+
+
+    .redes-grid {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    }
+
+
+}
+
+
+@media (max-width: 650px) {
+
+
+    .redes-page {
+
+        width: 94%;
+
+        padding: 35px 0 60px;
+
+    }
+
+
+    .redes-hero {
+
+        min-height: auto;
+
+        padding: 40px 27px;
+
+    }
+
+
+    .redes-hero h1 {
+
+        font-size: 30px;
+
+    }
+
+
+    .redes-hero p {
+
+        font-size: 14px;
+
+    }
+
+
+    .redes-hero-icono {
+
+        display: none;
+
+    }
+
+
+    .redes-listado {
+
+        margin-top: 60px;
+
+    }
+
+
+    .redes-listado-encabezado {
+
+        margin-bottom: 35px;
+
+    }
+
+
+    .redes-listado-encabezado h2 {
+
+        font-size: 28px;
+
+    }
+
+
+    .redes-listado-encabezado p {
+
+        font-size: 14px;
+
+    }
+
+
+    .redes-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 22px;
+
+    }
+
+
+    .redes-card {
+
+        min-height: 340px;
+
+        padding: 28px;
+
+    }
+
+
+    .redes-final {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        margin-top: 60px;
+
+        padding: 30px;
+
+    }
+
+
+    .redes-final-contenido h2 {
+
+        font-size: 22px;
+
+    }
+
+
+}
+
+
+@media (max-width: 400px) {
+
+
+    .redes-hero {
+
+        padding: 32px 22px;
+
+    }
+
+
+    .redes-hero h1 {
+
+        font-size: 26px;
+
+    }
+
+
+    .redes-card {
+
+        padding: 23px;
+
+    }
+
+
+    .redes-card-contenido h3 {
+
+        font-size: 22px;
+
+    }
+
+
+    .redes-card-contenido p {
+
+        font-size: 14px;
+
+    }
+
+
+    .redes-boton {
+
+        font-size: 13px;
+
+    }
+
+
+}

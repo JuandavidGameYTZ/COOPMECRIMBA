@@ -1,0 +1,453 @@
+
+/* ========================================= */
+/* CARRUSEL COOPMECRIMBA */
+/* ========================================= */
+
+
+/* CONTENEDOR PRINCIPAL */
+
+.coop-carrusel {
+
+    width: 90%;
+    max-width: 1200px;
+
+    margin: 60px auto;
+
+    padding: 30px 20px;
+
+    background-color: var(--blanco);
+
+    border-radius: 20px;
+
+}
+
+
+/* ENCABEZADO */
+
+.coop-carrusel-header {
+
+    text-align: center;
+
+    margin-bottom: 35px;
+
+}
+
+.coop-carrusel-header h2 {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 30px;
+
+    color: var(--verdemuyoscuro);
+
+    margin-bottom: 12px;
+
+}
+
+.coop-carrusel-header p {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 16px;
+
+    color: var(--negro);
+
+}
+
+
+/* CONTENEDOR DE LAS TARJETAS */
+
+.coop-carrusel-viewport {
+
+    width: 100%;
+
+    overflow: hidden;
+
+    border-radius: 15px;
+
+}
+
+
+/* LISTA DE TARJETAS */
+
+.coop-carrusel-track {
+
+    display: flex;
+
+    width: 100%;
+
+    transition: transform 0.5s ease-in-out;
+
+}
+
+
+/* CADA TARJETA DEL CARRUSEL */
+
+.coop-carrusel-slide {
+
+    flex: 0 0 100%;
+
+    width: 100%;
+
+    display: flex;
+
+    justify-content: center;
+
+    padding: 10px 5px 20px;
+
+}
+
+
+/* DISEÑO INTERNO DE LA TARJETA */
+
+.coop-carrusel-card {
+
+    width: 100%;
+
+    max-width: 700px;
+
+    min-height: 390px;
+
+    padding: 35px 30px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    background-color: var(--blancoclarito);
+
+    border-radius: 18px;
+
+
+            border: 3px solid var(--blancoclarito); 
+
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+}
+
+
+/* EFECTO HOVER DE LA TARJETA */
+
+.coop-carrusel-card:hover {
+
+        border: 3px solid var(--verdeoscuro); 
+
+    transform: translateY(-4px);
+
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.16);
+
+}
+
+
+/* LOGO DE COOPMECRIMBA */
+
+.coop-carrusel-logo {
+
+    width: 115px;
+
+    height: 115px;
+
+    object-fit: contain;
+
+    margin-bottom: 20px;
+
+}
+
+
+/* TITULO DE CADA TARJETA */
+
+.coop-carrusel-card h3 {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 25px;
+
+    color: var(--verdeoscuro);
+
+    margin-bottom: 15px;
+
+}
+
+
+/* DESCRIPCION */
+
+.coop-carrusel-card p {
+
+    max-width: 540px;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 16px;
+
+    line-height: 1.7;
+
+    color: var(--negro);
+
+    margin-bottom: 25px;
+
+}
+
+
+/* BOTON LEER MAS */
+
+.coop-carrusel-leermas {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 12px 25px;
+
+    background-color: var(--verdeoscuro);
+
+    color: var(--blanco);
+
+    font-family: Arial, sans-serif;
+
+    font-size: 15px;
+
+    text-decoration: none;
+
+    border-radius: 8px;
+
+    transition: background-color 0.2s ease, transform 0.2s ease;
+
+}
+
+
+/* HOVER LEER MAS */
+
+.coop-carrusel-leermas:hover {
+
+    background-color: var(--verdemuyoscuro);
+
+    transform: translateY(-2px);
+
+}
+
+
+.coop-carrusel-leermas span {
+
+    font-size: 20px;
+
+}
+
+
+/* ========================================= */
+/* CONTROLES DEL CARRUSEL */
+/* ========================================= */
+
+
+.coop-carrusel-controles {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 25px;
+
+    margin-top: 25px;
+
+}
+
+
+/* BOTONES IZQUIERDA Y DERECHA */
+
+.coop-carrusel-anterior,
+.coop-carrusel-siguiente {
+
+    width: 45px;
+
+    height: 45px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background-color: var(--blanco);
+
+    color: var(--verdeoscuro);
+
+    border: 2px solid var(--verdeoscuro);
+
+    border-radius: 50%;
+
+    font-size: 18px;
+
+    cursor: pointer;
+
+    transition: background-color 0.2s ease, color 0.2s ease;
+
+}
+
+
+/* HOVER BOTONES */
+
+.coop-carrusel-anterior:hover,
+.coop-carrusel-siguiente:hover {
+
+    background-color: var(--verdeoscuro);
+
+    color: var(--blanco);
+
+}
+
+
+/* INDICADORES */
+
+.coop-carrusel-indicadores {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 12px;
+
+}
+
+
+/* CIRCULITOS */
+
+.coop-carrusel-dot {
+
+    width: 12px;
+
+    height: 12px;
+
+    padding: 0;
+
+    background-color: var(--blancogris);
+
+    border: none;
+
+    border-radius: 50%;
+
+    cursor: pointer;
+
+    transition: background-color 0.3s ease, transform 0.3s ease;
+
+}
+
+
+/* INDICADOR ACTIVO */
+
+.coop-carrusel-dot.activo {
+
+    background-color: var(--verdeoscuro);
+
+    transform: scale(1.3);
+
+}
+
+
+/* ========================================= */
+/* RESPONSIVE */
+/* ========================================= */
+
+
+@media(max-width: 768px) {
+
+    .coop-carrusel {
+
+        width: 95%;
+
+        padding: 25px 12px;
+
+        margin: 35px auto;
+
+    }
+
+
+    .coop-carrusel-header h2 {
+
+        font-size: 25px;
+
+    }
+
+
+    .coop-carrusel-header p {
+
+        font-size: 14px;
+
+    }
+
+
+    .coop-carrusel-card {
+
+        min-height: 370px;
+
+        padding: 25px 18px;
+
+    }
+
+
+    .coop-carrusel-card h3 {
+
+        font-size: 22px;
+
+    }
+
+
+    .coop-carrusel-card p {
+
+        font-size: 14px;
+
+    }
+
+
+    .coop-carrusel-logo {
+
+        width: 100px;
+
+        height: 100px;
+
+    }
+
+}
+
+
+@media(max-width: 400px) {
+
+    .coop-carrusel-controles {
+
+        gap: 18px;
+
+    }
+
+
+    .coop-carrusel-anterior,
+    .coop-carrusel-siguiente {
+
+        width: 38px;
+
+        height: 38px;
+
+        font-size: 15px;
+
+    }
+
+
+    .coop-carrusel-dot {
+
+        width: 10px;
+
+        height: 10px;
+
+    }
+
+}

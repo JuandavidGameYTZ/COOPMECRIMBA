@@ -1,0 +1,445 @@
+    :root {
+        /* Colores reutilizables en toda la barra de navegación */
+        --blanco: #fff;
+        --blancogris: #a3a3a3;
+        --verdeclaro: #5DCC17;
+        --verde: #2CB121;
+        --verdeoscuro: #016F30;
+        --verdemuyoscuro: #033B22;
+        --negro: #000000; 
+        --blancotransparente: rgba(255, 255, 255, 0.7);
+    }
+
+    /* Restablece márgenes y rellenos predeterminados del navegador */
+    *{
+    margin: 0;
+    padding: 0;
+
+    }
+
+    /* Contenedor principal de la barra de navegación */
+    .navbar {
+        background-color: var(--blanco);
+        border-radius: 20px;
+    }
+
+    /* Lista que organiza los elementos de la barra horizontalmente */
+    .navbar ul {
+
+        list-style: none;
+    display: flex;
+    align-items: center;
+        border-radius: 20px;
+        box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Altura uniforme de los elementos de navegación */
+    .navbar li{
+
+    height: 100px;
+
+    }
+
+    /* Estilo base de los enlaces habituales */
+    .navbar a.navhovr {
+        height: 100%;
+        padding: 0 30px;
+        text-decoration: none;
+        display: flex;
+        align-items: center;
+        color: var(--negro);
+        font-size: 16px;
+        font-family: Arial, sans-serif;
+        transition: background-color 0.2s ease, color 0.1s ease;
+    }
+
+    /* Enlace final de la barra, con esquinas derechas redondeadas */
+    .navbar a.endnavhovr{
+
+    height: 100%;
+    padding: 0 30px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    color:  var(--negro);
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    transition: background-color 0.2s ease, color 0.1s ease;
+        border-top-right-radius: 15px;
+        border-bottom-right-radius: 15px;
+
+
+    }
+
+    /* Resalta el enlace final cuando se pasa el cursor */
+    .navbar a.endnavhovr:hover {
+        background-color: var(--verdeoscuro);
+        color: var(--blanco);
+        border-top-right-radius: 15px;
+        border-bottom-right-radius: 15px;
+    }
+
+    /* Enlace inicial de la barra, con esquinas izquierdas redondeadas */
+    .navbar a.startnavhovr{
+
+    height: 100%;
+    padding: 0 30px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    color:  var(--negro);
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    transition: background-color 0.2s ease, color 0.1s ease;
+        border-top-left-radius: 15px;
+        border-bottom-left-radius: 15px;
+
+    }
+
+
+    /* Resalta el enlace inicial cuando se pasa el cursor */
+    .startnavhovr:hover {
+        background-color: var(--verdeoscuro);
+        color: var(--blanco);
+        border-top-left-radius: 15px;
+        border-bottom-left-radius: 15px;
+    }
+
+    /* Color y transición de los enlaces habituales */
+    .navbar a.navhovr {
+        color: var(--negro);
+        transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    /* Efecto de los enlaces habituales al pasar el cursor */
+    .navbar a.navhovr:hover {
+        background-color: var(--verdeoscuro);
+        color: var(--blanco);
+    }
+
+    /* Cambia a blanco el icono del enlace activo */
+    .navbar a.navhovr:hover .material-symbols-outlined {
+        color: var(--blanco);
+    }
+
+
+
+    /* Espacio reservado para el logotipo */
+    .navbar .logo-container {
+        margin-right: auto;
+        height: 100px;
+    }
+
+    /* Alinea verticalmente el enlace del logotipo */
+    .navbar .logo-container a {
+        height: 100%;
+        padding: 0 15px;
+        display: flex;
+        align-items: center;
+    }
+
+    /* Tamaño y ajuste de la imagen del logotipo */
+    .navbar .logo-container img {
+        width:90px;
+        height: auto;
+        object-fit: contain;
+    }
+
+    /* Menú lateral fijo, oculto inicialmente fuera de la pantalla */
+    .navbar .sidenavbar {
+        position: fixed;
+        top: 0;
+        right: 0;
+        height: 100vh;
+        width: 250px;
+        z-index: 999;
+
+        background-color: var(--blancotransparente);
+        box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+
+        /* Animación */
+        opacity: 0;
+        visibility: hidden;
+        transform: translateX(100%);
+        transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease;
+    }
+
+    /* Estado visible del menú lateral y animación de entrada */
+    .navbar .sidenavbar.active {
+        opacity: 1;
+        visibility: visible;
+        transform: translateX(0);
+    }
+
+
+    /* Cada opción del menú lateral ocupa todo el ancho */
+    .sidenavbar li {
+
+    width: 100%;
+
+    }
+
+
+    /* Espacio adicional para los enlaces del menú lateral */
+    .sidenavbar a {
+        padding-right: 45px;
+    }
+
+    /* Dimensiones básicas del botón hamburguesa */
+    .menu-button {
+        list-style: none;
+        height: 60px;
+    }
+
+    /* Presentación y alineación del enlace que abre el menú */
+    .menu-icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 60px;
+        height: 60px;
+        padding: 0;
+        transition: background-color 0.2s ease;
+        height: 100%;
+        padding: 0 30px;
+        text-decoration: none;
+        display: flex;
+        align-items: center;
+        color: var(--negro);
+        border-top-right-radius: 15px;
+        border-bottom-right-radius: 15px;
+
+    }
+
+    /* Tamaño, color y transición del icono de apertura */
+    .menu-icon svg {
+        width: 28px;
+        height: 28px;
+        fill: var(--negro);
+        transition: fill 0.2s ease, transform 0.2s ease;
+    }
+
+    /* Fondo del botón de apertura al pasar el cursor */
+    .menu-icon:hover {
+        background-color: var(--verdeoscuro);
+    }
+
+    /* Cambia el icono de apertura a blanco al pasar el cursor */
+    .menu-icon:hover svg {
+        fill: var(--blanco);
+    }
+
+
+    /* Contenedor del botón para cerrar el menú lateral */
+    .close-button {
+        list-style: none;
+        height: 60px;
+    }
+
+    /* Presentación y alineación del enlace de cierre */
+    .close-icon {
+        display: flex;
+        align-items: flex-end;
+        justify-content: right;
+        height: 60px;
+        padding: 0;
+            height: 100%;
+        padding: 0 30px;
+        text-decoration: none;
+        display: flex;
+        align-items: center;
+        color: var(--negro);
+        font-size: 16px;
+        font-family: Arial, sans-serif;
+    }
+
+    /* Tamaño y transición del icono de cierre */
+    .close-icon svg {
+        width: 28px;
+        height: 28px;
+        fill: var(--negro);
+        transition: fill 0.2s ease, transform 0.2s ease;
+    }
+
+    /* Resalta el contenedor del botón de cierre */
+    .close-button:hover {
+        background-color: var(--verdeoscuro);
+        border-radius: 15px 15px 0 0;
+    }
+
+    /* Cambia el color y gira el icono al pasar el cursor */
+    .close-icon:hover svg {
+        fill: var(--blanco);
+        transform: rotate(90deg);
+    }
+
+    /* Oculta el botón hamburguesa en pantallas grandes */
+    .menu-button {
+        display: none;
+    }
+
+    /* Separación entre iconos y texto de la barra principal */
+    .navbar .material-symbols-outlined {
+        margin-right: 10px;
+    }
+
+    /* Separación entre iconos y texto del menú lateral */
+    .sidenavbar .material-symbols-outlined {
+        margin-right: 10px;
+    }
+
+
+    /* Clase auxiliar para ocultar elementos */
+    .hidden {
+    display: none !important;
+}
+
+
+
+
+/* ====================================== */
+/* NAVBAR RESPONSIVE */
+/* ====================================== */
+
+/* Ajustes para tabletas y pantallas de hasta 1050 píxeles */
+@media (max-width: 1050px) {
+
+/* ASEGURAR QUE EL BOTON SE PUEDA OCULTAR */
+
+
+    /* Muestra el botón hamburguesa en pantallas estrechas */
+    .navbar > ul:last-child .menu-button {
+        display: flex;
+    }
+
+    /* Permite ocultar el botón aunque la regla adaptable lo muestre */
+    .navbar > ul:last-child .menu-button.hidden {
+        display: none !important;
+    }
+
+    
+
+    /* BARRA PRINCIPAL */
+
+    /* Distribuye la barra en tres columnas para centrar el logotipo */
+    .navbar > ul:last-child {
+
+        display: grid;
+
+        grid-template-columns: 1fr auto 1fr;
+
+        align-items: center;
+
+        min-height: 100px;
+
+    }
+
+
+    /* OCULTAR ENLACES */
+
+    /* Oculta enlaces secundarios en el diseño adaptable */
+    .hideonmobile {
+
+        display: none;
+
+    }
+
+
+    /* LOGO CENTRADO */
+
+    /* Coloca y centra el logotipo en la columna central */
+    .navbar > ul:last-child .logo-container {
+
+        grid-column: 2;
+
+        grid-row: 1;
+
+        margin: 0;
+
+        height: 100px;
+
+        display: flex;
+
+        justify-content: center;
+
+        align-items: center;
+
+    }
+
+
+    /* BOTÓN HAMBURGUESA */
+
+    /* Coloca el botón hamburguesa en el extremo derecho */
+    .navbar > ul:last-child .menu-button {
+
+        grid-column: 3;
+
+        grid-row: 1;
+
+        display: flex;
+
+        justify-self: end;
+
+        height: 100px;
+
+    }
+
+
+    /* Centra el icono hamburguesa dentro de su espacio */
+    .navbar > ul:last-child .menu-icon {
+
+        width: 60px;
+
+        height: 100%;
+
+        padding: 0;
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: center;
+
+    }
+
+
+    /* BORDES */
+
+    /* Quita el redondeo del enlace inicial en móvil */
+    .navbar a.startnavhovr {
+
+        border-radius: 0;
+
+    }
+
+    /* Ajusta las esquinas del enlace final en el diseño adaptable */
+    .navbar a.endnavhovr {
+
+        border-radius: 0 0 15px 15px;
+
+    }
+
+}
+
+
+/* PANTALLAS PEQUEÑAS */
+
+/* Ajustes específicos para móviles de hasta 400 píxeles */
+@media (max-width: 400px) {
+
+    /* El menú lateral ocupa todo el ancho en móviles pequeños */
+    .navbar .sidenavbar {
+
+        width: 100%;
+
+    }
+
+}

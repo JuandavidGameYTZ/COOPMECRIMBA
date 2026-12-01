@@ -1,0 +1,876 @@
+:root {
+    --blanco: #fff;
+    --blancoclarito: #f7f7f7;
+    --blancogris: #a3a3a3;
+    --verdeclaro: #5DCC17;
+    --verde: #2CB121;
+    --verdeoscuro: #016F30;
+    --verdemuyoscuro: #033B22;
+    --negro: #000000; 
+    --blancotransparente: rgba(255, 255, 255, 0.7);
+}
+
+/*Inicio carrusel*/
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+
+    background: linear-gradient(135deg, var(--blanco), var(--blancogris));
+
+}
+
+
+.conteiner {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 30px;
+
+}
+
+/* Carrusel */
+
+.Carrusel-contenedor {
+
+    width: 100%;
+    max-width: 1200px;
+
+}
+
+.Carrusel-card-wrapper {
+
+    width: 100%;
+
+}
+
+.Carrusel-card-list {
+
+    display: flex;
+    justify-content: center;
+    list-style: none;
+
+}
+
+/* Tarjeta */
+
+.Carrusel-card-list .Carrusel-card {
+
+    width: 700px;
+    max-width: 100%;
+
+}
+
+.Carrusel-card-list .Carrusel-card .Carrusel-card-link {
+
+    width: 100%;
+    display: block;
+    background: var(--blanco);
+    padding: 18px;
+    border-radius: 12px;
+    text-decoration: none;
+
+}
+
+/* Imagen */
+
+.Carrusel-card-list .Carrusel-card-image {
+
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+
+}
+
+
+
+/* ========================================== */
+/* REQUISITOS PARA HACERSE SOCIO */
+/* ========================================== */
+
+
+/* CONTENEDOR PRINCIPAL */
+
+.requisitos-socio {
+
+    width: 90%;
+
+    max-width: 1100px;
+
+    margin: 70px auto;
+
+    padding: 45px;
+
+    background-color: var(--blanco);
+
+    border-radius: 20px;
+
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.10);
+
+}
+
+
+/* ENCABEZADO */
+
+.requisitos-socio-encabezado {
+
+    text-align: center;
+
+    margin-bottom: 45px;
+
+}
+
+
+.requisitos-socio-etiqueta {
+
+    display: inline-block;
+
+    padding: 8px 18px;
+
+    margin-bottom: 15px;
+
+    background-color: rgba(93, 204, 23, 0.15);
+
+    color: var(--verdeoscuro);
+
+    border-radius: 20px;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    letter-spacing: 1.5px;
+
+}
+
+
+.requisitos-socio-encabezado h2 {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 32px;
+
+    color: var(--verdemuyoscuro);
+
+    margin-bottom: 15px;
+
+}
+
+
+.requisitos-socio-encabezado p {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 16px;
+
+    color: var(--blancogris);
+
+    line-height: 1.6;
+
+}
+
+
+/* LISTA DE REQUISITOS */
+
+.requisitos-socio-lista {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 22px;
+
+}
+
+
+/* TARJETAS */
+
+.requisito-socio-card {
+display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 25px;
+    background-color: var(--blancoclarito);
+    border: 1px solid rgba(1, 111, 48, 0.12);
+    border-radius: 40px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+        border: 3px solid var(--blanco);
+
+
+}
+
+
+/* EFECTO HOVER */
+
+.requisito-socio-card:hover {
+
+    transform: translateY(-4px);
+
+    border-color: var(--verdeoscuro);
+
+    border: 3px solid var(--verdeoscuro);
+
+    box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.08);
+
+}
+
+
+/* NUMERACION */
+
+.requisito-socio-numero {
+
+    min-width: 55px;
+
+    height: 55px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background-color: var(--verdeoscuro);
+
+    color: var(--blanco);
+
+    border-radius: 12px;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+}
+
+
+/* CONTENIDO DE LAS TARJETAS */
+
+.requisito-socio-contenido {
+
+    flex: 1;
+
+}
+
+
+.requisito-socio-contenido h3 {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 21px;
+
+    color: var(--verdemuyoscuro);
+
+    margin-bottom: 10px;
+
+}
+
+
+.requisito-socio-contenido p {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 17px;
+
+    color: var(--negro);
+
+    line-height: 1.7;
+
+}
+
+
+/* MONTOS DESTACADOS */
+
+.requisito-socio-contenido strong {
+
+    color: var(--verdeoscuro);
+
+    font-weight: bold;
+
+}
+
+
+/* PIE DE LA SECCION */
+
+.requisitos-socio-pie {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    margin-top: 35px;
+
+    padding: 20px;
+
+    background-color: rgba(93, 204, 23, 0.10);
+
+    border-radius: 10px;
+
+}
+
+
+.requisitos-socio-pie p {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    color: var(--verdeoscuro);
+
+    text-align: center;
+
+}
+
+
+.requisitos-socio-decoracion {
+
+    width: 9px;
+
+    height: 9px;
+
+    min-width: 9px;
+
+    background-color: var(--verde);
+
+    border-radius: 50%;
+
+}
+
+
+
+/* ========================================== */
+/* UBICACION COOPMECRIMBA */
+/* ========================================== */
+
+
+/* CONTENEDOR PRINCIPAL */
+
+.coop-ubicacion {
+
+    width: 90%;
+
+    max-width: 1100px;
+
+    margin: 70px auto;
+
+    padding: 45px;
+
+    background-color: var(--blanco);
+
+    border-radius: 20px;
+
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.10);
+
+}
+
+
+/* ENCABEZADO */
+
+.coop-ubicacion-encabezado {
+
+    text-align: center;
+
+    margin-bottom: 40px;
+
+}
+
+
+.coop-ubicacion-etiqueta {
+
+    display: inline-block;
+
+    padding: 8px 18px;
+
+    margin-bottom: 15px;
+
+    background-color: rgba(93, 204, 23, 0.15);
+
+    color: var(--verdeoscuro);
+
+    border-radius: 20px;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    letter-spacing: 1.5px;
+
+}
+
+
+.coop-ubicacion-encabezado h2 {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 32px;
+
+    color: var(--verdemuyoscuro);
+
+    margin-bottom: 15px;
+
+}
+
+
+.coop-ubicacion-encabezado p {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 16px;
+
+    color: var(--blancogris);
+
+    line-height: 1.6;
+
+}
+
+
+/* CONTENEDOR DE INFORMACION Y MAPA */
+
+.coop-ubicacion-contenido {
+
+    display: grid;
+
+    grid-template-columns: 0.85fr 1.5fr;
+
+    gap: 30px;
+
+    align-items: stretch;
+
+}
+
+
+/* INFORMACION DE LA UBICACION */
+
+.coop-ubicacion-informacion {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    justify-content: center;
+
+    padding: 30px;
+
+    background-color: #f8faf7;
+
+    border-radius: 15px;
+
+    border: 1px solid rgba(1, 111, 48, 0.12);
+
+}
+
+
+/* ICONO PRINCIPAL */
+
+.coop-ubicacion-icono {
+
+    width: 60px;
+
+    height: 60px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background-color: var(--verdeoscuro);
+
+    color: var(--blanco);
+
+    border-radius: 15px;
+
+    margin-bottom: 20px;
+
+}
+
+
+.coop-ubicacion-icono span {
+
+    font-size: 32px;
+
+}
+
+
+/* TITULO */
+
+.coop-ubicacion-informacion h3 {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 23px;
+
+    color: var(--verdemuyoscuro);
+
+    margin-bottom: 12px;
+
+}
+
+
+/* DESCRIPCION */
+
+.coop-ubicacion-informacion > p {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 14px;
+
+    color: #555555;
+
+    line-height: 1.6;
+
+    margin-bottom: 20px;
+
+}
+
+
+/* DIRECCION */
+
+.coop-ubicacion-direccion {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 12px;
+
+    margin-bottom: 25px;
+
+}
+
+
+.coop-ubicacion-direccion span {
+
+    color: var(--verdeoscuro);
+
+    font-size: 23px;
+
+}
+
+
+.coop-ubicacion-direccion p {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 14px;
+
+    color: #555555;
+
+    line-height: 1.7;
+
+}
+
+
+/* BOTON COMO LLEGAR */
+
+.coop-ubicacion-boton {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    padding: 13px 22px;
+
+    background-color: var(--verdeoscuro);
+
+    color: var(--blanco);
+
+    border-radius: 8px;
+
+    text-decoration: none;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    transition: background-color 0.2s ease,
+                transform 0.2s ease;
+
+}
+
+
+.coop-ubicacion-boton:hover {
+
+    background-color: var(--verdemuyoscuro);
+
+    transform: translateY(-2px);
+
+}
+
+
+/* MAPA */
+
+.coop-ubicacion-mapa {
+
+    width: 100%;
+
+    min-height: 400px;
+
+    overflow: hidden;
+
+    border-radius: 15px;
+
+    border: 2px solid rgba(1, 111, 48, 0.15);
+
+}
+
+
+.coop-ubicacion-mapa iframe {
+
+    display: block;
+
+    width: 100%;
+
+    height: 100%;
+
+    min-height: 400px;
+
+    border: none;
+
+}
+
+
+/* ========================================== */
+/* RESPONSIVE */
+/* ========================================== */
+
+
+@media (max-width: 768px) {
+
+    .coop-ubicacion {
+
+        width: 94%;
+
+        padding: 30px 20px;
+
+        margin: 45px auto;
+
+    }
+
+
+    .coop-ubicacion-encabezado h2 {
+
+        font-size: 26px;
+
+    }
+
+
+    .coop-ubicacion-encabezado p {
+
+        font-size: 14px;
+
+    }
+
+
+    .coop-ubicacion-contenido {
+
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+
+    }
+
+
+    .coop-ubicacion-informacion {
+
+        padding: 25px;
+
+    }
+
+
+    .coop-ubicacion-mapa {
+
+        min-height: 350px;
+
+    }
+
+
+    .coop-ubicacion-mapa iframe {
+
+        min-height: 350px;
+
+    }
+
+}
+
+
+@media (max-width: 400px) {
+
+    .coop-ubicacion {
+
+        padding: 25px 15px;
+
+    }
+
+
+    .coop-ubicacion-encabezado h2 {
+
+        font-size: 23px;
+
+    }
+
+
+    .coop-ubicacion-informacion h3 {
+
+        font-size: 20px;
+
+    }
+
+
+    .coop-ubicacion-mapa {
+
+        min-height: 300px;
+
+    }
+
+
+    .coop-ubicacion-mapa iframe {
+
+        min-height: 300px;
+
+    }
+
+}
+
+
+
+/* ========================================== */
+/* RESPONSIVE */
+/* ========================================== */
+
+
+@media (max-width: 768px) {
+
+    .requisitos-socio {
+
+        width: 94%;
+
+        padding: 30px 20px;
+
+        margin: 45px auto;
+
+    }
+
+
+    .requisitos-socio-encabezado h2 {
+
+        font-size: 26px;
+
+    }
+
+
+    .requisitos-socio-encabezado p {
+
+        font-size: 14px;
+
+    }
+
+
+    .requisitos-socio-lista {
+
+        grid-template-columns: 1fr;
+
+        gap: 15px;
+
+    }
+
+
+    .requisito-socio-card {
+
+        padding: 20px;
+
+    }
+
+
+    .requisito-socio-contenido h3 {
+
+        font-size: 17px;
+
+    }
+
+
+    .requisito-socio-contenido p {
+
+        font-size: 13px;
+
+    }
+
+}
+
+
+@media (max-width: 400px) {
+
+    .requisitos-socio {
+
+        padding: 25px 15px;
+
+    }
+
+
+    .requisitos-socio-encabezado h2 {
+
+        font-size: 23px;
+
+    }
+
+
+    .requisito-socio-card {
+
+        gap: 13px;
+
+        padding: 16px;
+
+    }
+
+
+    .requisito-socio-numero {
+
+        min-width: 45px;
+
+        height: 45px;
+
+        font-size: 15px;
+
+    }
+
+
+    .requisito-socio-contenido h3 {
+
+        font-size: 15px;
+
+    }
+
+
+    .requisitos-socio-pie p {
+
+        font-size: 13px;
+
+    }
+
+}

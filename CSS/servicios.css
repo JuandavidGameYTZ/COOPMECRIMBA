@@ -1,0 +1,712 @@
+
+/* ========================================== */
+/* PAGINA DE SERVICIOS COOPMECRIMBA */
+/* ========================================== */
+
+
+/* CONTENEDOR GENERAL */
+
+.servicios-page {
+
+    width: 90%;
+
+    max-width: 1250px;
+
+    margin: 0 auto;
+
+    padding: 60px 0 90px;
+
+}
+
+
+/* ========================================== */
+/* ENCABEZADO PRINCIPAL */
+/* ========================================== */
+
+
+.servicios-hero {
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    overflow: hidden;
+
+    min-height: 320px;
+
+    padding: 60px 65px;
+
+    background: linear-gradient(
+        120deg,
+        var(--verdemuyoscuro),
+        var(--verdeoscuro)
+    );
+
+    border-radius: 22px;
+
+}
+
+
+.servicios-hero-contenido {
+
+    position: relative;
+
+    z-index: 2;
+
+    max-width: 750px;
+
+}
+
+
+.servicios-etiqueta {
+
+    display: inline-block;
+
+    padding: 9px 18px;
+
+    margin-bottom: 22px;
+
+    background-color: rgba(255, 255, 255, 0.15);
+
+    color: var(--blanco);
+
+    border-radius: 20px;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+}
+
+
+.servicios-hero h1 {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 42px;
+
+    color: var(--blanco);
+
+    margin-bottom: 22px;
+
+}
+
+
+.servicios-hero p {
+
+    max-width: 700px;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+
+    color: rgba(255, 255, 255, 0.85);
+
+}
+
+
+/* DECORACION DEL ENCABEZADO */
+
+.servicios-hero-decoracion {
+
+    width: 180px;
+
+    height: 180px;
+
+    min-width: 180px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    margin-left: 30px;
+
+    border: 2px solid rgba(255, 255, 255, 0.2);
+
+    background-color: rgba(255, 255, 255, 0.08);
+
+    border-radius: 50%;
+
+}
+
+
+.servicios-hero-decoracion span {
+
+    font-size: 100px;
+
+    color: rgba(255, 255, 255, 0.9);
+
+}
+
+
+/* ========================================== */
+/* LISTADO DE SERVICIOS */
+/* ========================================== */
+
+
+.servicios-listado {
+
+    margin-top: 85px;
+
+}
+
+
+/* ENCABEZADO DEL LISTADO */
+
+.servicios-listado-encabezado {
+
+    margin-bottom: 45px;
+
+    text-align: center;
+
+}
+
+
+.servicios-listado-encabezado span {
+
+    display: block;
+
+    margin-bottom: 15px;
+
+    color: var(--verdeoscuro);
+
+    font-family: Arial, sans-serif;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+}
+
+
+.servicios-listado-encabezado h2 {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 34px;
+
+    color: var(--verdemuyoscuro);
+
+    margin-bottom: 15px;
+
+}
+
+
+.servicios-listado-encabezado p {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 16px;
+
+    line-height: 1.7;
+
+    color: var(--blancogris);
+
+}
+
+
+/* ========================================== */
+/* GRID DE TARJETAS */
+/* ========================================== */
+
+
+.servicios-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 28px;
+
+}
+
+
+/* TARJETAS */
+
+.servicios-card {
+
+    display: flex;
+
+    flex-direction: column;
+
+    min-height: 330px;
+
+    padding: 32px;
+
+    background-color: var(--blanco);
+
+    border: 1px solid rgba(1, 111, 48, 0.12);
+
+    border-radius: 18px;
+
+    box-shadow: 0px 4px 14px rgba(0, 0, 0, 0.06);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
+
+}
+
+
+/* HOVER TARJETAS */
+
+.servicios-card:hover {
+
+    transform: translateY(-7px);
+
+    border-color: var(--verde);
+
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.10);
+
+}
+
+
+/* PARTE SUPERIOR DE TARJETA */
+
+.servicios-card-superior {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-bottom: 30px;
+
+}
+
+
+/* ICONOS */
+
+.servicios-card-icono {
+
+    width: 75px;
+
+    height: 75px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background-color: rgba(93, 204, 23, 0.13);
+
+    border-radius: 18px;
+
+    transition: background-color 0.3s ease;
+
+}
+
+
+.servicios-card-icono span {
+
+    color: var(--verdeoscuro);
+
+    font-size: 38px;
+
+}
+
+
+.servicios-card:hover .servicios-card-icono {
+
+    background-color: var(--verdeoscuro);
+
+}
+
+
+.servicios-card:hover .servicios-card-icono span {
+
+    color: var(--blanco);
+
+}
+
+
+/* NUMERO */
+
+.servicios-card-numero {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    color: var(--blancogris);
+
+}
+
+
+/* CONTENIDO */
+
+.servicios-card-contenido {
+
+    flex: 1;
+
+}
+
+
+.servicios-card-contenido h3 {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 21px;
+
+    line-height: 1.4;
+
+    color: var(--verdemuyoscuro);
+
+    margin-bottom: 16px;
+
+}
+
+
+.servicios-card-contenido p {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 15px;
+
+    line-height: 1.8;
+
+    color: #666666;
+
+}
+
+
+/* PARTE INFERIOR */
+
+.servicios-card-pie {
+
+    margin-top: 30px;
+
+    padding-top: 18px;
+
+    border-top: 1px solid rgba(1, 111, 48, 0.12);
+
+}
+
+
+.servicios-card-pie span {
+
+    display: inline-block;
+
+    padding: 7px 13px;
+
+    background-color: rgba(93, 204, 23, 0.12);
+
+    color: var(--verdeoscuro);
+
+    border-radius: 20px;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+}
+
+
+/* ========================================== */
+/* MENSAJE FINAL */
+/* ========================================== */
+
+
+.servicios-final {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 30px;
+
+    margin-top: 85px;
+
+    padding: 45px;
+
+    background: linear-gradient(
+        120deg,
+        rgba(93, 204, 23, 0.12),
+        rgba(1, 111, 48, 0.08)
+    );
+
+    border-radius: 18px;
+
+    border: 1px solid rgba(1, 111, 48, 0.12);
+
+}
+
+
+.servicios-final-icono {
+
+    width: 80px;
+
+    height: 80px;
+
+    min-width: 80px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background-color: var(--verdeoscuro);
+
+    border-radius: 18px;
+
+}
+
+
+.servicios-final-icono span {
+
+    color: var(--blanco);
+
+    font-size: 42px;
+
+}
+
+
+.servicios-final-contenido h2 {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 24px;
+
+    color: var(--verdemuyoscuro);
+
+    margin-bottom: 12px;
+
+}
+
+
+.servicios-final-contenido p {
+
+    font-family: Arial, sans-serif;
+
+    font-size: 15px;
+
+    line-height: 1.8;
+
+    color: #555555;
+
+}
+
+
+/* ========================================== */
+/* RESPONSIVE */
+/* ========================================== */
+
+
+@media (max-width: 1000px) {
+
+
+    .servicios-hero {
+
+        padding: 45px;
+
+    }
+
+
+    .servicios-hero h1 {
+
+        font-size: 35px;
+
+    }
+
+
+    .servicios-hero-decoracion {
+
+        width: 130px;
+
+        height: 130px;
+
+        min-width: 130px;
+
+    }
+
+
+    .servicios-hero-decoracion span {
+
+        font-size: 75px;
+
+    }
+
+
+    .servicios-grid {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 22px;
+
+    }
+
+
+}
+
+
+@media (max-width: 650px) {
+
+
+    .servicios-page {
+
+        width: 94%;
+
+        padding: 35px 0 60px;
+
+    }
+
+
+    .servicios-hero {
+
+        min-height: auto;
+
+        padding: 40px 27px;
+
+    }
+
+
+    .servicios-hero h1 {
+
+        font-size: 30px;
+
+    }
+
+
+    .servicios-hero p {
+
+        font-size: 15px;
+
+    }
+
+
+    .servicios-hero-decoracion {
+
+        display: none;
+
+    }
+
+
+    .servicios-listado {
+
+        margin-top: 60px;
+
+    }
+
+
+    .servicios-listado-encabezado {
+
+        margin-bottom: 30px;
+
+    }
+
+
+    .servicios-listado-encabezado h2 {
+
+        font-size: 28px;
+
+    }
+
+
+    .servicios-listado-encabezado p {
+
+        font-size: 14px;
+
+    }
+
+
+    .servicios-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+
+    }
+
+
+    .servicios-card {
+
+        min-height: 290px;
+
+        padding: 28px;
+
+    }
+
+
+    .servicios-final {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        margin-top: 60px;
+
+        padding: 30px;
+
+    }
+
+
+    .servicios-final-contenido h2 {
+
+        font-size: 21px;
+
+    }
+
+
+}
+
+
+@media (max-width: 400px) {
+
+
+    .servicios-hero {
+
+        padding: 32px 22px;
+
+    }
+
+
+    .servicios-hero h1 {
+
+        font-size: 26px;
+
+    }
+
+
+    .servicios-card {
+
+        padding: 23px;
+
+    }
+
+
+    .servicios-card-contenido h3 {
+
+        font-size: 19px;
+
+    }
+
+
+    .servicios-card-contenido p {
+
+        font-size: 14px;
+
+    }
+
+
+}
