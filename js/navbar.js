@@ -3,7 +3,8 @@
 
 const navbarContainer = document.getElementById('navbar-container');
 
-fetch('./Components/navbar.html')    .then(response => {
+fetch('./Components/navbar.html')
+    .then(response => {
 
         if (!response.ok) {
             throw new Error('No se pudo cargar el navbar');
@@ -29,13 +30,11 @@ fetch('./Components/navbar.html')    .then(response => {
 window.ShowSidenavbar = function () {
 
     const sidenavbar = navbarContainer.querySelector('.sidenavbar');
-
     const menuButton = navbarContainer.querySelector('.menu-button');
 
     if (!sidenavbar || !menuButton) return;
 
     sidenavbar.classList.add('active');
-
     menuButton.classList.add('hidden');
 
 };
@@ -46,13 +45,11 @@ window.ShowSidenavbar = function () {
 window.CloseSidenavbar = function () {
 
     const sidenavbar = navbarContainer.querySelector('.sidenavbar');
-
     const menuButton = navbarContainer.querySelector('.menu-button');
 
     if (!sidenavbar || !menuButton) return;
 
     sidenavbar.classList.remove('active');
-
     menuButton.classList.remove('hidden');
 
 };
