@@ -3,8 +3,7 @@
 
 const navbarContainer = document.getElementById('navbar-container');
 
-fetch('./Components/navbar.html')
-    .then(response => {
+fetch('./Components/navbar.html')    .then(response => {
 
         if (!response.ok) {
             throw new Error('No se pudo cargar el navbar');
