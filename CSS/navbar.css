@@ -19,9 +19,55 @@
 
     /* Contenedor principal de la barra de navegación */
     .navbar {
-        background-color: var(--blanco);
-        border-radius: 20px;
+    position: relative;
+
+    isolation: isolate;
+
+    background: transparent;
+
+    border-radius: 20px;
     }
+
+    .navbar::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 0;
+
+    background-color: var(--blancotransparente);
+
+    backdrop-filter: blur(12px);
+
+    -webkit-backdrop-filter: blur(12px);
+
+    border-radius: inherit;
+
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+
+    pointer-events: none;
+
+}
+
+.navbar > ul:last-child {
+
+    position: relative;
+
+    z-index: 1;
+
+}
+
+
+/* MANTENER EL MENU LATERAL POR ENCIMA */
+
+.navbar .sidenavbar {
+
+    z-index: 1001;
+
+}
 
     /* Lista que organiza los elementos de la barra horizontalmente */
     .navbar ul {
@@ -302,6 +348,30 @@
     display: none !important;
 }
 
+
+
+/* ====================================== */
+/* NAVBAR SIEMPRE FIJO */
+/* ====================================== */
+
+#navbar-container {
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    z-index: 1000;
+
+}
+
+#navbar-container .navbar {
+
+    width: 100%;
+
+}
 
 
 

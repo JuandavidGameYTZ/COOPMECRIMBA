@@ -218,6 +218,10 @@
 .nosotros-identidad {
 
     margin-top: 90px;
+    background-color: var(--blanco);
+    padding: 40px 60px;
+    border-radius: 22px;
+
 
 }
 
@@ -454,6 +458,9 @@
 .nosotros-historia {
 
     margin-top: 110px;
+    background-color: var(--blanco);
+    padding: 50px 60px;
+    border-radius: 22px;
 
 }
 
@@ -526,7 +533,7 @@
 
     font-style: italic;
 
-    color: var(--blancogris);
+    color: var(--negro);
 
 }
 

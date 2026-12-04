@@ -2,12 +2,21 @@
     --blanco: #fff;
     --blancoclarito: #f7f7f7;
     --blancogris: #a3a3a3;
-    --verdeclaro: #5DCC17;
+    --verdeclaro: #86cb5c;
+    --verdedeshidratado: #5dcc1721;
     --verde: #2CB121;
     --verdeoscuro: #016F30;
     --verdemuyoscuro: #033B22;
     --negro: #000000; 
     --blancotransparente: rgba(255, 255, 255, 0.7);
+}
+
+body {
+    padding-top: 100px;
+}
+
+.navbar li {
+    height: 100px;
 }
 
 /*Inicio carrusel*/
@@ -105,7 +114,7 @@ body {
 
     max-width: 1100px;
 
-    margin: 70px auto;
+margin: -51px auto 40px auto;
 
     padding: 45px;
 
@@ -173,7 +182,7 @@ body {
 
     font-size: 16px;
 
-    color: var(--blancogris);
+    color: var(--negro);
 
     line-height: 1.6;
 
@@ -216,8 +225,6 @@ display: flex;
 
     transform: translateY(-4px);
 
-    border-color: var(--verdeoscuro);
-
     border: 3px solid var(--verdeoscuro);
 
     box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.08);
@@ -239,9 +246,9 @@ display: flex;
 
     justify-content: center;
 
-    background-color: var(--verdeoscuro);
+    background-color: var(--verdedeshidratado);
 
-    color: var(--blanco);
+    color: var(--verdeoscuro);
 
     border-radius: 12px;
 
@@ -250,6 +257,16 @@ display: flex;
     font-size: 18px;
 
     font-weight: bold;
+
+}
+
+.requisito-socio-card:hover .requisito-socio-numero{
+
+
+   background-color: var(--verdeoscuro);
+
+    color: var(--blanco);
+    
 
 }
 
@@ -435,7 +452,7 @@ display: flex;
 
     font-size: 16px;
 
-    color: var(--blancogris);
+    color: var(--negro);
 
     line-height: 1.6;
 
@@ -471,13 +488,26 @@ display: flex;
 
     padding: 30px;
 
-    background-color: #f8faf7;
+    background-color: var(--blancoclarito);
 
     border-radius: 15px;
 
     border: 1px solid rgba(1, 111, 48, 0.12);
+        border: 3px solid var(--blanco);
+
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+
 
 }
+
+.coop-ubicacion-informacion:hover {
+
+    border: 3px solid var(--verdeoscuro);
+    transform: translateY(-4px);
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.16);
+
+
+    }
 
 
 /* ICONO PRINCIPAL */
@@ -533,9 +563,9 @@ display: flex;
 
     font-family: Arial, sans-serif;
 
-    font-size: 14px;
+    font-size: 16px;
 
-    color: #555555;
+    color: var(--negro);
 
     line-height: 1.6;
 
@@ -572,9 +602,9 @@ display: flex;
 
     font-family: Arial, sans-serif;
 
-    font-size: 14px;
+    font-size: 17px;
 
-    color: #555555;
+    color: var(--negro);
 
     line-height: 1.7;
 
@@ -599,18 +629,20 @@ display: flex;
 
     color: var(--blanco);
 
-    border-radius: 8px;
+    border-radius: 28px;
 
     text-decoration: none;
 
     font-family: Arial, sans-serif;
 
-    font-size: 14px;
+    font-size: 18px;
 
     font-weight: bold;
 
     transition: background-color 0.2s ease,
                 transform 0.2s ease;
+
+                      border: 3px solid var(--verdeoscuro);
 
 }
 
@@ -619,7 +651,9 @@ display: flex;
 
     background-color: var(--verdemuyoscuro);
 
-    transform: translateY(-2px);
+    transform: translateY(-1px);
+
+          border: 3px solid var(--verdeoscuro);
 
 }
 
@@ -773,7 +807,6 @@ display: flex;
 
         padding: 30px 20px;
 
-        margin: 45px auto;
 
     }
 
